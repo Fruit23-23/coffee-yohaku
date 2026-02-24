@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu | 珈琲と余白</title>
+  <meta name="description" content="表参道のカフェ『珈琲と余白』のプロトタイプサイトです。" />
+  <link rel="stylesheet" href="src/css/style.css" />
+</head>
+<body>
+<div id="top"></div>
+<header class="site-header">
+  <div class="container header-top">
+    <a class="logo" href="index.html" aria-label="珈琲と余白 ホームへ">
+      <img src="src/img/logo.png" alt="珈琲と余白 ロゴ" />
+    </a>
+
+    <div class="site-title" aria-label="店名">珈琲と余白</div>
+
+    <button id="hamburger" class="hamburger" aria-label="メニューを開く" aria-expanded="false">
+      <span aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <div class="container header-nav">
+    <nav class="nav" aria-label="グローバルナビゲーション">
+      <a href="index.html">Home</a>
+      <a href="menu.html" aria-current="page">Menu</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu" aria-label="モバイルメニュー">
+    <a href="index.html">Home</a>
+    <a href="menu.html" aria-current="page">Menu</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Menu</h2><div class="line"></div>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="メニュー タブ">
+        <button class="tab" type="button" role="tab" aria-selected="true" data-tab="lunch">Lunch</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-tab="food">Food</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-tab="drink">Drink</button>
+      </div>
+
+      <div class="menu-panels">
+        <div class="panel" data-panel="lunch">
+          <div class="paper-bg">
+          <div class="menu-grid">
+            <article class="menu-card">
+              <div class="thumb" aria-hidden="true"><img class="recommendation_img" src="src/img/lunch.jpg" alt="ランチメニュー" /></div>
+              <div>
+                <h3>サンドウィッチランチ</h3>
+                <p class="meta">スープ付き / 11:00〜</p>
+                <div class="price">¥1,100</div>
+              </div>
+            </article>
+            <article class="menu-card">
+              <div class="thumb" aria-hidden="true"><img class="recommendation_img" src="src/img/lunch.jpg" alt="ランチメニュー" /></div>
+              <div>
+                <h3>ハンバーグランチ</h3>
+                <p class="meta">サラダ付き / 11:00〜</p>
+                <div class="price">¥1,300</div>
+              </div>
+            </article>
+            <article class="menu-card">
+              <div class="thumb" aria-hidden="true"><img class="recommendation_img" src="src/img/lunch.jpg" alt="ランチメニュー" /></div>
+              <div>
+                <h3>サラダランチ</h3>
+                <p class="meta">スープ付き / 11:00〜</p>
+                <div class="price">¥1,200</div>
+              </div>
+            </article>
+            <article class="menu-card">
+              <div class="thumb" aria-hidden="true"><img class="recommendation_img" src="src/img/lunch.jpg" alt="ランチメニュー" /></div>
+              <div>
+                <h3>レディースランチ</h3>
+                <p class="meta">デザート付き / 11:00〜</p>
+                <div class="price">¥1,450</div>
+              </div>
+            </article>
+            <article class="menu-card">
+              <div class="thumb" aria-hidden="true"><img class="recommendation_img" src="src/img/lunch.jpg" alt="ランチメニュー" /></div>
+              <div>
+                <h3>オムライスランチ</h3>
+                <p class="meta">スープ付き / 11:00〜</p>
+                <div class="price">¥1,150</div>
+                <p class="meta">※卵の状選べます</p>
+              </div>
+            </article>
+            <article class="menu-card">
+              <div class="thumb" aria-hidden="true"><img class="recommendation_img" src="src/img/lunch.jpg" alt="ランチメニュー" /></div>
+              <div>
+                <h3>ラザニアランチ</h3>
+                <p class="meta">サラダ付き / 11:00〜</p>
+                <div class="price">¥1,380</div>
+                <p class="meta">※出来上がりまでお時間いただきます</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        </div>
+
+        <div class="panel" data-panel="food" hidden>
+          <div class="menu-grid">
+            <article class="menu-card">
+              <div class="thumb" aria-hidden="true"><img class="recommendation_img" src="src/img/food.jpg" alt="フードメニュー" /></div>
+              <div>
+                <h3>トースト</h3>
+                <p class="meta">バター / ジャム</p>
+                <div class="price">¥480</div>
+              </div>
+            </article>
+            <article class="menu-card">
+              <div class="thumb" aria-hidden="true"><img class="recommendation_img" src="src/img/food.jpg" alt="フードメニュー" /></div>
+              <div>
+                <h3>サンドウィッチ</h3>
+                <p class="meta">スープ付き / マスタード入ってます</p>
+                <div class="price">¥⑦50</div>
+              </div>
+            </article>
+            <article class="menu-card">
+              <div class="thumb" aria-hidden="true"><img class="recommendation_img" src="src/img/food.jpg" alt="フードメニュー" /></div>
+              <div>
+                <h3>パスタ</h3>
+                <p class="meta">固め / 普通</p>
+                <div class="price">¥880</div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="drink" hidden>
+          <div class="menu-grid">
+            <article class="menu-card">
+              <div class="thumb" aria-hidden="true"><img class="recommendation_img" src="src/img/drink.jpg" alt="ドリンクメニュー" /></div>
+              <div>
+                <h3>ブレンド</h3>
+                <p class="meta">Hot / Iced</p>
+                <div class="price">¥600</div>
+              </div>
+            </article>
+            <article class="menu-card">
+              <div class="thumb" aria-hidden="true"><img class="recommendation_img" src="src/img/drink.jpg" alt="ドリンクメニュー" /></div>
+              <div>
+                <h3>カフェラテ</h3>
+                <p class="meta">Hot / Iced</p>
+                <div class="price">¥680</div>
+              </div>
+            </article>
+            <article class="menu-card">
+              <div class="thumb" aria-hidden="true"><img class="recommendation_img" src="src/img/drink.jpg" alt="ドリンクメニュー" /></div>
+              <div>
+                <h3>フラペチーノ風</h3>
+                <p class="meta">季節限定</p>
+                <div class="price">¥780</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <small class="copyright">© 2026 珈琲と余白</small>
+    <button id="pageUp" class="pageup" type="button" aria-label="ページ上部へ">↑</button>
+  </div>
+</footer>
+<script src="src/js/main.js" defer></script>
+</body>
+</html>
